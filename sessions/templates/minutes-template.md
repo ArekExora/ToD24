@@ -316,19 +316,32 @@ FRONTMATTER FIELDS
     year only when the range crosses into a new year. Single timestamp if
     the session covers <1 in-fiction day (e.g.
     "23 Marpenoth 1489 DR, ~02:00 → ~14:00").
-  party_present — PCs whose player attended and ran the PC for at least
-    part of the session. Alphabetical. YAML BLOCK STYLE (- per line),
-    never flow form [a, b]. SCOPE: only PCs whose status is `active` AND
-    joined_at <= NN. Hidden NPCs (status: hidden in `campaign/npcs/`) are
-    separate from this roster — they never appear here, and their presence
-    at the table surfaces only in the GM file's §10 Secrets.
+  party_present / party_absent — **PLAYER-ATTENDANCE roster, NOT
+    stage-presence roster.** A PC belongs to party_present if their
+    player was at the table during the session and ran the PC for at
+    least part of it. A PC whose player was absent belongs to
+    party_absent even if that PC acts, speaks, or takes damage in the
+    minutes beats — because the GM or another player at the table ran
+    them in the player's stead. This is NORMAL and NOT a continuity
+    contradiction; do not flag or re-raise it. The GROUND TRUTH for who
+    was at the table is the individual audio tracks under
+    `sessions/session-NN/inputs/audios/tracks/` — one `.mp3` per player
+    who attended (plus `GM.mp3`). When in doubt, list the tracks.
+  party_present — alphabetical. YAML BLOCK STYLE (- per line), never
+    flow form [a, b]. SCOPE: only PCs whose status is `active` AND
+    joined_at <= NN. Hidden NPCs (status: hidden in `campaign/npcs/`)
+    are separate from this roster — they never appear here, and their
+    presence at the table surfaces only in the GM file's §10 Secrets.
     Edge cases:
       - Player attends but PC is silent / takes no actions → present
-        (they were on stage, available to act).
-      - PC is NPC'd by the GM because the player is absent → absent
-        (the player did not run them).
+        (the player was at the table, available to run the PC).
+      - PC is GM-run or run by another player because the player is
+        absent → absent (the player was not at the table).
+        Beats where the PC acts / is acted upon are NOT a contradiction
+        with absent status — they are the expected pattern for GM-run
+        PCs.
       - PC name appears in transcript only because another player
-        referenced them → absent (not actually on stage).
+        referenced them → absent (the player was not at the table).
   party_absent — visible roster minus party_present. Alphabetical, or
     "none". SCOPE: only PCs whose status is `active` AND joined_at <= NN.
   locations — top-level location names only ("Greenest", not
