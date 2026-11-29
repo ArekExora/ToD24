@@ -47,7 +47,12 @@ Sohey was not born to the chieftainship. In his youth he slipped out of the Nash
 
 Then he tried to steal a bowl of stew from a human in a traveller's camp, and the human — **Oshin Vey**, exiled from a mountain monastery for a quarrel he never named — put a hand on his wrist and gave him the bowl instead. There were four other travellers at the camp that night. They called themselves **The Jackals**.
 
-They were a wandering gray-market crew of five, held together by their founder, the half-elf bard **Branwen Moorcroft** — honey-tongued, long-memoried, the kind of leader who collected strays and called the sum *a company*. The other two were **Durmara Oakshield**, a shield dwarf battlemaster who ran logistics and judged everyone by whether they pulled their share, and **Ysalde**, a tiefling archfey-warlock whose pact she had never named to any of them. None of them cared that Sohey was a goblin; most of them had their own reasons for not caring where strangers came from.
+They were a wandering gray-market crew of five. None of them cared that Sohey was a goblin; most of them had their own reasons for not caring where strangers came from. The other four:
+
+- **Branwen Moorcroft** — half-elf, female. **Bard (College of Glamour).** Founder, face, and leader of the Jackals. Honey-tongued, long-memoried, the kind of leader who collected strays and called the sum *a company*. The only Jackal who ever met the Harper contact for the last job. **Killed** on the vault stair in Baldur's Gate (1485 DR). The scimitar Sohey carries today was hers.
+- **Oshin Vey** — human, male. **Monk (Way of Shadow).** Sohey's mentor. Exiled from a mountain monastery for a quarrel he never named. **Killed** on the vault stair alongside Branwen (1485 DR).
+- **Durmara Oakshield** — shield dwarf, female. **Fighter (Battle Master).** Muscle and quartermaster. Judged everyone by whether they pulled their share; called Sohey *the kid* for five years. **Alive**; last known to be in **Waterdeep**. No address, no contact since 1485 DR.
+- **Ysalde** — tiefling, female. **Warlock (Archfey pact).** The band's arcanist. The patron she never named to any of them. **Alive**; last known to be in **Luskan**. No address, no contact since 1485 DR.
 
 He stayed. His first year he was helper-boy — watching horses, picking locks under Branwen's eye, running messages. Oshin eventually took him on as a **Way-of-Shadow** student, and the darkness-throw, the arrow-catch, and the walking-speed that unsettled the party in the Greypeak woods are Oshin's techniques, Oshin's teaching.
 
@@ -58,6 +63,15 @@ A **verified Harper contact** commissioned the Jackals — via Branwen alone; th
 The vault was warded far past anything the brief had described. The **Flaming Fist** guards killed Oshin and Branwen holding the stair while the other three fled. The book stayed where it was. Sohey, Durmara, and Ysalde got clear and scattered. No one ever came for them afterward — not to pay out, not to make them answer.
 
 All three surviving Jackals know in their bones that the Harper sold them. Branwen died carrying the only name. Sohey has not seen Durmara or Ysalde in the five winters since; he knows the cities they went to — **Waterdeep** and **Luskan** — and nothing further. The scimitar at his hip was Branwen's. He walked back up the hidden paths to the Nashkag village with it and told the elders he was home.
+
+### The Jackals — notable operations
+
+*Chronological log of the band's canonised exploits. More may be added as further exploits are canonised.*
+
+- **1478 DR — The Baldur's Gate break.** A hundred bonded slaves pulled out of a Baldurian merchant's docks in a single night.
+- **1481 DR — The Open Lord's chain.** Lifted off Waterdeep's Open Lord in open court; kept and sold whole in Westgate the following month.
+- **1483 DR — The Red Wizard swap.** Six days spent as a Thayan delegation at an Amnian border post, no questions asked.
+- **1485 DR — The Baldur's Gate vault (the last job).** A verified Harper contact commissioned the theft of the **Book of Vile Darkness** from the Grand Duke's private vault for delivery to a sealed Harper vault. The wards and the Flaming Fist response were far past the brief. **Oshin** and **Branwen** killed on the vault stair; **Sohey, Durmara, Ysalde** escaped empty-handed. The book stayed. All three survivors believe the Harper sold them. Sohey left Baldur's Gate with Branwen's scimitar and walked home to the Nashkag Village, where he was made chief.
 
 ## Campaign notes
 

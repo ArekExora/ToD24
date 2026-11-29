@@ -1,7 +1,7 @@
 ---
 status: accepted
 date: 2026-11-08 17:45 - 21:00
-in_fiction_date: 17 Hammer 1490 DR, ~13:20 → ~19:30
+in_fiction_date: 17 Hammer 1490 DR, ~13:20 → ~19:00
 party_present:
   - Eguzkilore
   - Kaelthar
@@ -62,7 +62,7 @@ _~15:00, 17 Hammer 1490 DR_
 \column
 
 ## 5 - Through the snow
-_~16:00, 17 Hammer 1490 DR_
+_~15:30, 17 Hammer 1490 DR_
 
 1. They set off back to the lodge along a faint trail. Mialee shows Nyx an area map she stole from Talis's meeting room. With the cartographer's tools from Nuberroca, Nyx takes point with a good heart.
 2. The first hour reads easily; by about five the sun dips below the trees, and with it the cold creeps in and the snow begins to fall. Mialee wraps herself back into Nuberroca's furs; the southward trail still shows clearly enough for Nyx to follow.
@@ -70,7 +70,7 @@ _~16:00, 17 Hammer 1490 DR_
 4. By the third hour Eguzkilore suggests Kaelthar take wing and spot the lodge from above; Mialee counsels trust in Nyx instead. The halfling finds her own markers — branches she had broken on the way out — and walks them from one to the next until the lodge's cooking-smoke rises out of the pines ahead.
 
 ## 6 - Talis appears
-_~19:00, 17 Hammer 1490 DR_
+_~18:30, 17 Hammer 1490 DR_
 
 1. In the clearing outside the lodge the party settles their roles. Kaelthar will carry the totem forward as proof and announce the mission complete; Amidamaru hangs back well out of sight so that Trepsin's cloak stays unseen, and Mialee will not enter at all. Sinsong primes a touch of guiding magic to ride on Kaelthar when he starts talking.
 2. A kobold spots them from the east and runs for the lodge; Nuberroca gives chase and finds more of them on that side of the house. Every kobold the party has seen here until now has been dressed for scrubbing pots; now they all carry steel. Through the walls, doors open and voices rise in what sound like orders.
@@ -82,7 +82,7 @@ _~19:00, 17 Hammer 1490 DR_
 \page
 
 ## 7 - Talis's whistle
-_~19:30, 17 Hammer 1490 DR_
+_~19:00, 17 Hammer 1490 DR_
 
 1. Crossbow bolts burst out of murder holes in the antechamber's east wall; one strikes Nyx deep in the ribs, another thumps into Eguzkilore. Talis raises a short wand and throws a mote of frost that swells into an ice-ball before it slams Kaelthar in the chest, cold crawling across his armour where it lands.
 2. The two mercenaries — **Sorvic** and **Wessic** the Wizened, a grey-bearded old man with sixty hard years of war on him — drive forward and seize Kaelthar and Sinsong at the wrists. Sinsong lets himself be taken; Kaelthar tries to resist to no avail.

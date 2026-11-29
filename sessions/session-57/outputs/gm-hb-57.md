@@ -1,7 +1,7 @@
 ## Session 57 GM {{float:"right" 2026-11-08}}
 {wide}
 
-{{wide **Hunting lodge** {{float:"right" _17 Hammer 1490 DR, ~13:20 → ~19:30_}} }}
+{{wide **Hunting lodge** {{float:"right" _17 Hammer 1490 DR, ~13:20 → ~19:00_}} }}
 
 {{note
 **Party present:** _Eguzkilore, Kaelthar, Mialee, Nuberroca, Nyx, Sinsong_
@@ -22,12 +22,12 @@
 
 ### Events
 - Mialee lifts a pendant from Trepsin's pyre and consoles Sohey; the goblin then tears north at an unnatural speed.
-- ~14:00 — Sohey returns their stolen gear, magical spectacles and a magical pen; Mialee asks for proof and a delay.
+- Sohey returns their stolen gear, magical spectacles and a magical pen; Mialee asks for proof and a delay.
 - Sinsong's healing exposes Eguzkilore's magic-rejecting affliction — blisters bloom wherever the magic touches his skin.
-- ~15:00 — The Nashkag totem is delivered, Nuberroca duels Sohey as farewell, and rum and a sealed ceramic jar change hands.
-- ~16:00 — The party treks three snowed-over hours; Nyx navigates by her own broken-branch markers back to the lodge.
-- ~19:00 — Talis greets them armed, Kushpia at her shoulder and two mercenaries in the hall; weapons stay drawn.
-- ~19:30 — **Ambush sprung** — Talis falls to Nyx's shot as she flees her own wasp swarm; Kushpia and Sorvic killed; Nuberroca reclaims *Dragongleam*.
+- The Nashkag totem is delivered, Nuberroca duels Sohey as farewell, and rum and a sealed ceramic jar change hands.
+- The party treks three snowed-over hours; Nyx navigates by her own broken-branch markers back to the lodge.
+- Talis greets them armed, Kushpia at her shoulder and two mercenaries in the hall; weapons stay drawn.
+- **Ambush sprung** — Talis falls to Nyx's shot as she flees her own wasp swarm; Kushpia and Sorvic killed; Nuberroca reclaims *Dragongleam*.
 - A troll crashes through the east wing, killing Fenrir; Sinsong's fey guardians scythe eleven kobolds silently; Wessic falls.
 - **Three trolls converge** — one is killed and burned; Kaelthar drops shielding Sinsong; Fenwick emerges with armed kitchen staff.
 

@@ -16,7 +16,7 @@ The tribe has occupied its current village in the Greypeak Mountains for a long 
 - **Hidden and settled.** The village lies in a concealed spot in the mountains and does not migrate. Concealment is the tribe's oldest survival practice; the paths to the village are marked only in ways a Nashkag reads.
 - **Hunter-gatherer.** Mountain hunting, foraging, and small subsistence plots. A small herd of mountain goats.
 - **Council under the chief.** The chief (currently Sohey) speaks for the tribe; decisions of consequence are taken with a council of elders.
-- **Hospitality within, hostility without.** Outsiders who reach the village unarmed are heard out; outsiders in the surrounding forest are either avoided or, when the odds allow, killed.
+- **The Village is inviolable.** No outsider is allowed near it. Any who come close enough to glimpse the paths are driven off, or — when the odds allow — killed before they can carry what they have seen back. Nashkag dealings with outsiders, when they happen at all, happen in the forest, at a distance, and never at the Village hearth.
 
 ## Population
 
@@ -49,6 +49,7 @@ What the Nashkag have pieced together from ambushed couriers, interrogated strag
 - The cultists move treasure — chests, wrapped bundles, and occasional live prisoners — along a small number of forest trails between the lodge and a village to the north-east (Parnast, though the tribe does not always name it).
 - The cultists worship dragons and expect one to *return*; the tribe has heard the phrase *"they shall rise"* often enough from dying couriers to recognise it as a password of some kind.
 - Cultists sometimes arrive at the lodge from *elsewhere* — appearing near the lodge with no approach through the forest. The tribe correctly suspects magic but has no detail.
+- A **white dragon** has been seen several times above the woods between the lodge and Parnast since the cult arrived. Smaller winged reptiles, about a man's reach from wingtip to wingtip, pass the same sky between the two places by day and by night. The tribe has put no name to any of them, only that they belong to the cult and are of a kind.
 
 ## Notable members
 
