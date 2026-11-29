@@ -1,5 +1,5 @@
 {
-  "generated_at": "26/11/2026",
+  "generated_at": "29/11/2026",
   "campaign": {
     "pdfs": {
       "saga": "sessions/outputs/Saga.pdf",
@@ -16,7 +16,7 @@
       "pdfs": {
         "saga": null,
         "gm": null,
-        "minutes": null
+        "minutes": "sessions/session-58/outputs/S58 - Minutes.pdf"
       }
     },
     {
