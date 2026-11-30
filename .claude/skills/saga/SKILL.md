@@ -134,13 +134,19 @@ If a check fails, rewrite the affected passages. Apply fixes before Pass 4.
 
 **Pass 4 — Cold read.** Read the recap as a player who wasn't at the table. Are NPCs, locations, items, and prior-session references self-explanatory or do they assume context the reader doesn't have? Does each beat land without consulting the minutes? Trim, clarify, and tighten.
 
-**Pass 5 — Page-fit check.** Render a WIP PDF and verify the saga fits a single Homebrewery page:
+**Pass 5 — Page-fit check.** Measure page fit directly with the dedicated script instead of eyeballing a rendered PDF:
+
+```
+python3 .claude/skills/saga/check_pagefit.py sessions/session-<NN>/saga-<NN>.md
+```
+
+This uploads the saga to an anonymous Homebrewery brew, renders headless, and reports page count + pixel gap between the last body paragraph and the page's bottom edge. Exit codes: `0` = fits one page with ≥15px gap (ready to ship); `1` = content spans multiple pages (hard overflow); `2` = fits one page but gap is <15px (tight — compress further). Prior sagas land in the 30–40px gap range; use that as the anchor, not the current draft's. If overflow or tight, compress per [drafting-rules.md § length](drafting-rules.md#output-format) (merge paragraphs, trim atmospheric detail, shorten sentences) and **re-run `check_pagefit.py`** until the exit code is `0`. Do not render the WIP PDF repeatedly to eyeball; the script is both faster and objective. Only once `check_pagefit.py` passes, optionally render the WIP PDF for a one-shot visual sanity check:
 
 ```
 python3 .claude/skills/render_pdf.py sessions/session-<NN>/saga-<NN>.md --wip
 ```
 
-This writes `sessions/session-<NN>/outputs/S<NN> - Saga_WIP.pdf` — the `_WIP` suffix keeps the drafting-time render separate from the canonical `S<NN> - Saga.pdf`. Read the WIP PDF back and look for overflow: a final paragraph that truncates mid-sentence, text bleeding into the footer ribbon, or a last line sitting flush against (or past) the ornamental border all mean the content runs long. If overflow, compress per [drafting-rules.md § length](drafting-rules.md#output-format) (merge paragraphs, trim atmospheric detail, shorten sentences) and re-run `--wip` until the final line ends with a visible gap above the footer. Pypdf reporting `Pages: 1` is not sufficient — the headless renderer forces a single Letter page and clips what doesn't fit; verify visually. The `_WIP` file is drafting scratch — delete it (or let the next `/saga` run overwrite it) once the GM accepts the saga.
+The `_WIP` file is drafting scratch — delete it (or let the next `/saga` run overwrite it) once the GM accepts the saga. The canonical `S<NN> - Saga.pdf` is written by the same script without `--wip` after acceptance.
 
 ## Reference
 

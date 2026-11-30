@@ -55,8 +55,8 @@ Tracker for the per-session pipeline state. One row per session; keep it in asce
 | 27  | ✅      | ✅       | ⚠️   | 25 Nig ~20:00   | 29 Nig ~09:30   | ✅      |
 | 28  | ✅      | ✅       | ⚠️   | 29 Nig ~09:30   | 29 Nig ~15:00   | ✅      |
 | 29  | ✅      | ⚠️       | ❌   | 29 Nig ~15:00   | 30 Nig ~06:00?  | ✅      |
-| 30  | ✅      | ⚠️       | ❌   | 30 Nig ~09:00?  | 2 Hamm ~12:00   | +3h?    |
-| 31  | ✅      | ⚠️       | ❌   | 2 Hamm ~09:00?  | 4 Hamm ~08:30   | -3h?    |
+| 30  | ✅      | ⚠️       | ❌   | 30 Nig ~09:00?  | 1 Hamm ~12:00   | +3h?    |
+| 31  | ✅      | ⚠️       | ❌   | 2 Hamm ~09:00?  | 4 Hamm ~08:30   | +21h?   |
 | 32  | ✅      | ⚠️       | ❌   | 4 Hamm ~07:00?  | 9 Hamm ~12:00   | -1h30m? |
 | 33  | ✅      | ⚠️       | ❌   | 9 Hamm ~12:00   | 10 Hamm ~06:30  | ✅      |
 | 34  | ✅      | ⚠️       | ❌   | 10 Hamm ~06:30  | 10 Hamm ~21:00  | ✅      |
@@ -82,4 +82,6 @@ Tracker for the per-session pipeline state. One row per session; keep it in asce
 | 54  | ✅      | ⚠️       | ❌   | 16 Hamm ~12:40? | 16 Hamm ~22:00  | -20m?   |
 | 55  | ✅      | ✅       | ✅   | 16 Hamm ~22:00  | 17 Hamm ~08:20  | ✅      |
 | 56  | ✅      | ✅       | ✅   | 17 Hamm ~08:20  | 17 Hamm ~13:20  | ✅      |
-| 57  | ✅      | ✅       | ✅   | 17 Hamm ~13:20  | 17 Hamm ~19:30  | ✅      |
+| 57  | ✅      | ✅       | ✅   | 17 Hamm ~13:20  | 17 Hamm ~19:00  | ✅      |
+| 58  | ✅      | ✅       | ✅   | 17 Hamm ~19:00  | 17 Hamm ~19:50  | ✅      |
+| 59  | ✅      | ❌       | ❌   |                 |                 | —       |
