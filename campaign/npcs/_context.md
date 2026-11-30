@@ -533,6 +533,21 @@ factions:
 status: dead
 ---
 
+## Varram
+
+---
+name: Varram
+full_name: Varram the White
+nicknames: []
+gender: Male
+species:
+background:
+class:
+factions:
+  - Cult of the Dragon
+status: alive
+---
+
 ## Lord Zelan
 
 ---

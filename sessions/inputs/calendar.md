@@ -421,3 +421,4 @@ Month-by-month log. Each row tracks one Sunday (or the rare off-cadence day). `S
 | 2026-11-08 (Sun) | 57 | 17:45 - 21:00 | 17 Hammer 1490 DR    |
 | 2026-11-15 (Sun) | -  | No game       | -                    |
 | 2026-11-22 (Sun) | 58 | 17:30 - 21:10 | 17 Hammer 1490 DR    |
+| 2026-11-29 (Sun) | 59 | 17:00 - ?     | 17 Hammer 1490 DR; **Ariadne** joins; **Level up to 7** |

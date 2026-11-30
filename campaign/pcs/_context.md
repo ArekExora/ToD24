@@ -93,6 +93,84 @@ Bladesong, Booming Blade, Shadow Blade.
 
 - Leomund's Tiny Hut
 
+## Ariadne
+
+---
+name: Ariadne
+full_name: Ariadne
+nicknames: []
+gender: Female
+species: Goblin
+background: Charlatan
+class: Bard
+factions:
+  - Nashkag
+status: active
+player: Ana
+joined_at: 59
+---
+
+### Signature
+
+_To be filled in from observed play — Ariadne joined in S59._
+
+### Notable items
+
+- **Boots of Speed**
+
+### Full sheet (names only)
+
+#### Class features
+
+- Bardic Inspiration (Bonus Action)
+- Spellcasting
+- Expertise
+- Jack of All Trades
+- Font of Inspiration
+- Countercharm (Reaction)
+- Channeler _(College of Spirits)_
+- Spirits from Beyond (Action) _(College of Spirits)_
+- Empowered Channeling (Action) _(College of Spirits)_
+
+#### Species features
+
+- Fey Ancestry
+- Nimble Escape
+- Fury of the Small
+
+#### Spells
+
+##### Cantrips
+
+- Guidance
+- Mending
+- Minor Illusion
+- Vicious Mockery
+
+##### 1st level
+
+- Detect Magic
+- Dissonant Whispers
+- Faerie Fire
+- Healing Word
+- Tasha's Hideous Laughter
+
+##### 2nd level
+
+- Aid
+- Lesser Restoration
+- Suggestion
+
+##### 3rd level
+
+- Dispel Magic
+- Hypnotic Pattern
+- Spirit Guardians
+
+##### 4th level
+
+- Polymorph
+
 ## Eguzkilore
 
 ---

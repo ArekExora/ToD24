@@ -20,7 +20,7 @@ source: ToD
 
 ## Concept
 
-Cult of the Dragon **wyrmspeaker** — one of the few who holds parley with the dragons themselves. Craggnor named him on-camera as his direct superior; Talis kept a dossier on him. Operates out of Parnast in the Greypeak foothills.
+Cult of the Dragon **wyrmspeaker** — one of the few who holds parley with the dragons themselves. Craggnor named him on-camera as his direct superior; Talis kept a dossier on him. Current whereabouts unknown.
 
 ## Goal
 
@@ -35,7 +35,7 @@ Not defined.
 - **Stance:** Hostile.
 - Senior Cult leadership; above Talis's cell head in the chain of command.
 - Craggnor was his personal lieutenant and friend.
-- Working out of Parnast — Craggnor would not say what the cult's business there was, and insisted he did not know Varram's current whereabouts.
+- Craggnor insisted he did not know Varram's current whereabouts, nor what work the cult has at Parnast.
 
 ## Campaign notes
 

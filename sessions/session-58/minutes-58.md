@@ -39,7 +39,7 @@ _~19:00, 17 Hammer 1490 DR_
 
 \column
 
-## 3 - The end of Tharn
+## 3 - The end of Tharm
 
 1. Seeing Amidamaru's blade already in Morrigan's ribs, the kitchen staff start attacking. Morrigan grips her pendant, mutters a few words, and a spectral sword flickers into being behind the turtle and strikes at his back.
 2. From inside the main hall, **Oberyn** brings the pommel of his sword down on the prone Nyx in a clean stroke; she stops twitching and he throws himself atop her to bind her. The cultists are striking to subdue the whole way through — the lodge wants the party alive.
@@ -48,9 +48,9 @@ _~19:00, 17 Hammer 1490 DR_
 5. Eguzkilore sheathes his bow for a sword he was not ready to swing — the troll's guard slaps the blade out of his grip on the draw and spins it across the planks away from him.
 6. Sinsong, still on the floor behind the stair and half out of his fighting mind, crawls his way open to the first door, meets a kobold's face on the other side, and quietly shuts it again.
 7. Half for terror, half for the ache of the cold still in his bones, Sinsong burns himself down to call up his circle of fey guardians at a working he cannot usually reach — Nuberroca snaps at him to save the spells for healing instead but he refuses.
-8. The cleric then runs through the door to the kitchen, the fey spirits killing the kobold on the spot, and finds **Tharn**, the one cook they had always liked, calmly filleting meat.
-9. Tharn hears the shouting, drops his knife, and ambles toward the fray — greets Sinsong by name and asks what is going on, remarking there is a lot of noise.
-10. Sinsong tries to send him off with a polite lie, but Tharn walks straight into the aura of fey — the spirits open his face as he passes, and he goes down clutching his own throat before he understands.
+8. The cleric then runs through the door to the kitchen, the fey spirits killing the kobold on the spot, and finds **Tharm**, the one cook they had always liked, calmly filleting meat.
+9. Tharm hears the shouting, drops his knife, and ambles toward the fray — greets Sinsong by name and asks what is going on, remarking there is a lot of noise.
+10. Sinsong tries to send him off with a polite lie, but Tharm walks straight into the aura of fey — the spirits open his face as he passes, and he goes down clutching his own throat before he understands.
 
 {{pageNumber,auto}}
 {{footnote Tyranny of Dragons | Session 58}}
@@ -159,6 +159,7 @@ _~19:40, 17 Hammer 1490 DR_
 9. Mialee sinks her blade into him under a draught of her new poison; Craggnor shrugs her off and punches her down to the stones.
 10. The dwarf turns on Amidamaru next — the real threat still in his way — and a column of flame flares into being a foot from the turtle's face, taking him full on. He drops where he stands, and with him the dome collapses — the soft light winking out, the party's long rest dissolved.
 11. ***[EPIC]*** Mialee finishes it — a blade across Craggnor's neck as he reaches for the insignia in his mouth — and the dwarf dies on the cellar floor.
+12. Sinsong lays a hand on Nuberroca where he fell smoking, and on Amidamaru after Craggnor stops twitching — a quiet prayer over each holds them at the edge of dying — and the cellar falls quiet at last.
 
 {{pageNumber,auto}}
 {{footnote Tyranny of Dragons | Session 58}}

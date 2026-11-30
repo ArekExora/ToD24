@@ -39,20 +39,24 @@ Before emitting any B4/C2 command, read the audio file's stem to extract `<AUDIO
 
 ### A1 — Scaffold
 
-Ensure `audios/{tracks,clean,whisperx}/` exists (`mkdir -p`). If `tracks/` is empty, halt and ask the GM to drop one audio file per speaker, named with the **character name as the stem** (e.g. `Amidamaru.ogg`, `GM.ogg`). The stem becomes the speaker label downstream — misnaming costs an unrecoverable rewrite.
+Ensure `audios/{tracks,clean,whisperx}/` exists (`mkdir -p`). If `tracks/` is empty, halt and ask the GM to drop one audio file per speaker, named with the **character name as the stem** (e.g. `Amidamaru.ogg`, `GM.ogg`). A leading `s<NN>_` session-number prefix is also accepted (e.g. `s59_Amidamaru.ogg`, `s59_GM.ogg`) and stripped downstream so it never reaches the speaker label. No other prefixes or suffixes — misnaming costs an unrecoverable rewrite.
 
 ### A2 — Cleanup
 
-Validate each `tracks/*.{ext}` stem against `GM` + every active PC `name` in `campaign/pcs/*.md` (case-sensitive). Halt and surface mismatches; do not auto-rename. Then print, substituting `<NN>` and `<EXT>` (separate loop per extension if mixed):
+Validate each `tracks/*.{ext}` stem against `GM` + every active PC `name` in `campaign/pcs/*.md` (case-sensitive), stripping an optional leading `s<NN>_` prefix before matching. Halt and surface mismatches; do not auto-rename. Then print, substituting `<NN>` and `<EXT>` (separate loop per extension if mixed):
 
 ```bash
 cd "$(git rev-parse --show-toplevel)/sessions/session-<NN>/inputs/audios"
 for f in tracks/*.<EXT>; do
-  out="clean/$(basename "${f%.*}").wav"
+  stem="$(basename "${f%.*}")"
+  stem="${stem#s<NN>_}"
+  out="clean/${stem}.wav"
   [ -f "$out" ] && continue
   ffmpeg -i "$f" -ac 1 -ar 16000 -c:a pcm_s16le "$out"
 done
 ```
+
+The `${stem#s<NN>_}` expansion is a no-op when the prefix is absent, so the loop works for both naming forms. Clean WAVs (and thus every downstream artifact — WhisperX JSONs, merged transcript speaker labels) carry the bare character-name stem.
 
 ### A3 — WhisperX (per-track)
 
