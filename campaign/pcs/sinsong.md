@@ -71,7 +71,7 @@ Sleep, Command, Spirit Guardians.
 
 ## Full sheet
 
-_Snapshot at level 5._
+_Snapshot at level 7._
 
 ### Senses
 
@@ -93,6 +93,7 @@ _Snapshot at level 5._
 - Emboldening Bond _(Peace Domain)_
 - Protector _(Peace Domain)_
 - Balm of Peace _(Peace Domain, Channel Divinity)_
+- Potent Spellcasting.
 
 ### Species features (Aasimar)
 

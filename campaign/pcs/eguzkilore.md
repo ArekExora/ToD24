@@ -68,7 +68,7 @@ Archery fighting style, Magic Longbow.
 
 ## Full sheet
 
-_Snapshot at level 5._
+_Snapshot at level 7._
 
 ### Senses
 
@@ -81,6 +81,7 @@ _Snapshot at level 5._
 - Tactical Mind
 - Tactical Shift
 - Fighting Style — Archery
+- Fighting Style — Blind Fighting — blindsight out to 10 ft.
 - Weapon Mastery
 - Extra Attack (Multiattack)
 - Improved Critical _(Champion)_

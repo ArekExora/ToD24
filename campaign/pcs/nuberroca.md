@@ -39,6 +39,7 @@ Uncover the source of the corruption threatening his mountain pass and prove wor
 - **Notable items:**
   - **Longsword +1** — +1 to attack and damage rolls.
   - **Pendant of Iron Will** _(known in-character as the "Pendant of Sinsong's Warrior")_ — immune to the Charmed condition; advantage on Wisdom saves against spells and magical effects.
+  - **Horror Helmet** _(attuned)_ — +1 AC. Claimed from a Helmed Horror in the hunting lodge (S59).
 - **Open hooks:** none tracked yet
 
 ---
