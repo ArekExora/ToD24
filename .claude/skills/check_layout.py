@@ -8,7 +8,7 @@ columns, extends past the page edge, or whose title wraps to more lines
 than in the source is a translation-length problem (prose too long for
 the slot the source carved out).
 
-Three failure modes:
+Four failure modes:
 
   1. Column spill — translation's scene content reaches further right
      than source's (e.g. source scene fits in column 1, translation
@@ -17,6 +17,11 @@ Three failure modes:
      right or bottom edge (content clipped by `page.pdf()`).
   3. Title wrap — translation's `h2` scene title renders taller than
      source's (title wrapped onto a second line).
+  4. Bullet clipping — translation's scene renders fewer visible bullets
+     than source's. Catches CSS multi-column overflow that silently
+     clips late bullets into an off-page column — the geometric x/y
+     signals can miss this when HB's CSS varies, but the bullet count
+     per scene is markdown-dictated and must match.
 
 Exit 0 = layout matches. Exit 1 = findings printed. Exit 2 = usage error.
 
@@ -107,6 +112,33 @@ INSPECT_JS = """
             }
             node = walker.nextNode();
         }
+        // Count top-level numbered bullets in this scene. The markdown
+        // gives each scene N bullets; the rendered DOM should match. If
+        // the browser clips late bullets into an off-page column or
+        // hides them via overflow, the count drops — a signal the
+        // geometric right/bottom extents sometimes miss.
+        const pageEl = pages[entry.pageIdx];
+        const pageRect = pageEl.getBoundingClientRect();
+        let liTotal = 0;
+        let liVisible = 0;
+        const walker2 = document.createTreeWalker(document.body, NodeFilter.SHOW_ELEMENT);
+        walker2.currentNode = h;
+        let n = walker2.nextNode();
+        while (n && n !== nextH) {
+            if (n.tagName === 'LI' && n.parentElement && n.parentElement.tagName === 'OL') {
+                liTotal++;
+                const lr = n.getBoundingClientRect();
+                const visible = (
+                    lr.width > 0 && lr.height > 0 &&
+                    lr.right <= pageRect.right + 5 &&
+                    lr.bottom <= pageRect.bottom + 5 &&
+                    lr.left >= pageRect.left - 5 &&
+                    lr.top >= pageRect.top - 5
+                );
+                if (visible) liVisible++;
+            }
+            n = walker2.nextNode();
+        }
         return {
             sceneIdx: i,
             pageIdx: entry.pageIdx,
@@ -117,6 +149,8 @@ INSPECT_JS = """
             titleTop: Math.round(hRect.top),
             maxRight: Math.round(maxRight),
             maxBottom: Math.round(maxBottom),
+            liTotal: liTotal,
+            liVisible: liVisible,
         };
     });
     return { pages: pageMeta, scenes: scenes };
@@ -304,6 +338,39 @@ def compare(source: dict, translation: dict) -> list[dict]:
             "root_causes": root_causes,
         })
 
+    # Bullet clipping: translation's scene has fewer *visible* bullets
+    # than the source's same scene. Each scene's markdown bullet count
+    # is identical between source and translation by construction, so
+    # the rendered-visible counts must match. When CSS multi-column
+    # spills late bullets into an off-page third column (or clips them
+    # via overflow:hidden), the visible count drops while the DOM count
+    # stays the same — a signal the geometric maxRight / maxBottom
+    # comparisons sometimes miss.
+    for i, (s, t) in enumerate(zip(source["scenes"], translation["scenes"])):
+        if t["pageIdx"] in reported_pages:
+            continue
+        # Only flag when source renders all its bullets visibly — if
+        # source itself has clipped bullets, the markdown is the problem,
+        # not the translation.
+        if s["liTotal"] == 0 or s["liVisible"] < s["liTotal"]:
+            continue
+        if t["liVisible"] < t["liTotal"]:
+            reported_pages.add(t["pageIdx"])
+            root_causes = [
+                {"scene_idx": j, "title": translation["scenes"][j]["titleText"]}
+                for j in range(i + 1)
+                if translation["scenes"][j]["pageIdx"] == t["pageIdx"]
+            ]
+            findings.append({
+                "kind": "bullet-clip",
+                "scene_idx": i,
+                "page_idx": t["pageIdx"],
+                "title": t["titleText"],
+                "li_total": t["liTotal"],
+                "li_visible": t["liVisible"],
+                "root_causes": root_causes,
+            })
+
     # Page-bottom overflow for the final scene on each page: if the
     # translation's last-on-page scene extends past the page bottom while
     # the source's doesn't, content is being clipped off the bottom.
@@ -385,6 +452,14 @@ def report(source_path: Path, translation_path: Path, findings: list[dict]) -> i
                 f"  page {page} — content past page bottom "
                 f"({f['translation_max_bottom']}px vs page bottom "
                 f"{f['page_bottom']}px) → tighten any of: {roots}"
+            )
+        elif kind == "bullet-clip":
+            roots = ", ".join(repr(r["title"]) for r in f["root_causes"])
+            print(
+                f"  page {page} — scene {f['title']!r}: only "
+                f"{f['li_visible']}/{f['li_total']} bullets render inside "
+                "the page frame (rest spill off-page) → tighten any of: "
+                f"{roots}"
             )
     return 1
 

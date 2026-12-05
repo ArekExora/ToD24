@@ -54,3 +54,13 @@ Emitted on every page immediately before `\page`. The build script reads the lit
 - **Opened:** 6 Uktar 1489 DR (S14)
 - **Description:** A long caravan journey up the Trade Way, with the heroes riding alongside the suspected cultists.
 - **Page breaks after:** (none)
+
+## Into the Mere
+- **Opened:** 9 Hammer 1490 DR (S33)
+- **Description:** The cargo leaves the road for a bog-sunken castle in the Mere of Dead Men, hiding the cult's portal to parts unknown.
+- **Page breaks after:** (none)
+
+## The Greypeaks
+- **Opened:** 16 Hammer 1490 DR (S54)
+- **Description:** High in the mountains: a cult hunting lodge, a logging village under its heel, and a frozen fortress.
+- **Page breaks after:** (none)

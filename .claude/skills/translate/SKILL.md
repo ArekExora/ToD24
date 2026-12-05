@@ -188,11 +188,12 @@ python3 .claude/skills/check_layout.py \
     sessions/session-<NN>/resumen-<NN>.md
 ```
 
-The check renders both files, compares per-scene geometry, and treats the source as the ground-truth layout. It reports three failure modes:
+The check renders both files, compares per-scene geometry, and treats the source as the ground-truth layout. It reports four failure modes:
 
 - **`title wrap`** — a scene title renders taller than the source's; the Spanish title line-broke. Shown as `page N — scene '…': title wraps … → shorten the title`.
 - **`column shift`** — a scene's title x-position in the translation sits one column further right than in the source. Shown as `page N — scene '…': shifted <px>px right (one column over) → tighten '<root-cause-scene>'[, '<another>'…]`. **The `→ tighten` names the scenes to shorten — not the shifted scene itself.** The shifted scene is downstream of the real cause (the preceding scene that overflowed its column and pushed everything over).
 - **`page overflow`** — the final scene on a page extends past the page's bottom edge. Shown as `page N — content past page bottom … → tighten any of: '<root-cause-scene>'[, …]`.
+- **`bullet clip`** — a scene renders fewer visible bullets than it should: the browser pushed the late ones into an off-page column (HB's CSS multi-column spills past the page frame when a column overflows). Shown as `page N — scene '…': only X/Y bullets render inside the page frame (rest spill off-page) → tighten any of: '<root-cause-scene>'[, …]`. Catches the horizontal-overflow case the `maxRight` / `maxBottom` geometric signals occasionally miss.
 
 Exit 0 and you're done — report the PDF path and stop.
 
@@ -234,6 +235,7 @@ The skill runs this loop autonomously — no user input between iterations.
    - **`title wrap`** → shorten the named scene's title.
    - **`column shift`** → tighten the prose of every scene listed after `→ tighten` (multiple scenes = any or all of them contribute; tightening more than one compounds).
    - **`page overflow`** → tighten the prose of any scene listed after `→ tighten any of`.
+   - **`bullet clip`** → tighten the prose of any scene listed after `→ tighten any of`; the flagged scene is usually its own root cause (it's the one whose bullets are spilling), but earlier scenes in the same column feed it and may also contribute.
 2. Re-run `render_pdf.py` and `check_layout.py`.
 3. Repeat. **Cap at 3 iterations.**
 

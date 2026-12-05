@@ -57,8 +57,13 @@ _~07:00, 18 Hammer 1490 DR_
 2. The three servants cross the kitchen at a run: Sinsong catches sight of them and throws a working of sleep after them — Gastyn stops for a second, the others bolt past him.
 3. Gastyn stirs free of the drowsy a breath later; he hears Angrath calling his name from the southeast room and makes his own choice.
 4. The butler asks the one question the party cannot answer — why they were penned in a room with the house a slaughterhouse around them. Gastyn turns and bolts inside the room.
-5. Mialee follows them to the room with the troll-smashed wall, but they are not there. Outside, the fresh fallen snow bears no footprints.
+5. Mialee follows them to the room with the troll-smashed wall, but they are not there. Outside, the fresh fallen snow bears no footprints — the servants did not go that way.
 6. The elf checks the room looking for a hatch or a seam in the rugs — nothing moves, no hidden exit.
+7. Back in the kitchen, Sinsong and Ariadne catch sight of two figures running down the west corridor toward the room with the animal heads. Sinsong lumbers after them as fast as his gear will let him with Ariadne at his heels, but the pair are through the window before either can reach them.
+8. Asked who they were, Sinsong tells Ariadne they were old cultists — a lie. He had recognised **Brother Caemon** and **Miresella**, the two prisoners the party had freed the night before, slipping out after one look at the slaughter.
+9. From the hole in the southeast wall, Mialee sees the rest of it plainly: two sets of footprints leaving the southwest window and running south across the snow, straight into the forest.
+
+\column
 
 ## 4 - The animated plate
 
@@ -68,8 +73,6 @@ _~07:00, 18 Hammer 1490 DR_
 4. He crows at Mialee — *"no me hace falta saber lo que es la magia para usarla"* — and claims the helm. It reshapes to fit his massive head, granting him improved protection.
 5. Mialee pieces together what the cultists had argued over mid-fight the night before — this was the defence they could not activate.
 6. Mialee points to a hunting-scene tapestry hanging on the wall, pressing Nuberroca to further encumber himself with it if he wants.
-
-\column
 
 ## 5 - Baphomet's altar
 
