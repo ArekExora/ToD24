@@ -1,5 +1,5 @@
 {
-  "generated_at": "30/11/2026",
+  "generated_at": "05/12/2026",
   "campaign": {
     "pdfs": {
       "saga": "sessions/outputs/Saga.pdf",
@@ -9,6 +9,16 @@
     }
   },
   "sessions": [
+    {
+      "n": 59,
+      "real_date": "29/11/2026",
+      "in_fiction_date": "17 Hammer 1490 DR",
+      "pdfs": {
+        "saga": "sessions/session-59/outputs/S59 - Saga.pdf",
+        "gm": "sessions/session-59/outputs/S59 - GM.pdf",
+        "minutes": "sessions/session-59/outputs/S59 - Minutes.pdf"
+      }
+    },
     {
       "n": 58,
       "real_date": "22/11/2026",
