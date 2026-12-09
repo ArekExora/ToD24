@@ -41,7 +41,7 @@ Emitted on every page immediately before `\page`. The build script reads the lit
 
 ## Greenest in flames
 - **Opened:** 22 Marpenoth 1489 DR (S01)
-- **Description:** Greenest is burning, bandits and a blue dragon are raiding the town. The cult of the dragon must be stopped.
+- **Description:** Greenest is burning, bandits and a blue dragon are raiding the town. The Cult of the Dragon must be stopped.
 - **Page breaks after:** (none)
 
 ## Catching the Cult
@@ -53,7 +53,8 @@ Emitted on every page immediately before `\page`. The build script reads the lit
 ## The Trade Way
 - **Opened:** 6 Uktar 1489 DR (S14)
 - **Description:** A long caravan journey up the Trade Way, with the heroes riding alongside the suspected cultists.
-- **Page breaks after:** (none)
+- **Page breaks after:** 
+    - 29 Nightal 1489 DR, S28, 2
 
 ## Into the Mere
 - **Opened:** 9 Hammer 1490 DR (S33)

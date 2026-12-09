@@ -82,7 +82,7 @@ The cult has dispersed with the stolen cargo. The party tries to find them.
 {{runeTable,wide,frame
   {{note
   ## The Trade Way
-  **6 Uktar 1489 DR** (S14) → 
+  **6 Uktar 1489 DR** (S14) → **29 Nightal 1489 DR** (S28)
   }}
 A long caravan journey up the Trade Way, with the heroes riding alongside the suspected cultists.
 }}
@@ -114,6 +114,61 @@ A long caravan journey up the Trade Way, with the heroes riding alongside the su
 | 25      | S27      | **Nyx** rescued, the doppelganger impersonating her killed. |
 | 26      | S27      | **Carlon Amoffel** the Harper killed overnight. |
 | 29      | S27      | **Anton** fled with a wagon of the cult treasure. |
+| 29      | S28      | Party arrived at **Waterdeep**; **Beyd** paid out the caravan fees and the caravan dissolved at the gate. |
+| 29      | S28      | **Elodin** intercepted the party hunting **Sinsong**; after killing a city guard he was subdued, then teleported away. |
+}}
+
+{{pageNumber,auto}}
+{{footnote Tyranny of Dragons | Timeline}}
+\page
+
+{{wide
+### Nightal 1489 DR
+| Date    | Session  | Event                      |
+|:--------|:---------|:---------------------------|
+| 29      | S28      | **Jamna** stabbed **Mialee** over the **Harpers'** gold; subdued, she was found with several of the cult treasures. |
+| ...     | ...      | ... |
+}}
+
+::
+{{runeTable,wide,frame
+  {{note
+  ## Into the Mere
+  **9 Hammer 1490 DR** (S33) → **15 Hammer 1490 DR** (S44)
+  }}
+The cargo leaves the road for a bog-sunken castle in the Mere of Dead Men, hiding the cult's portal to parts unknown.
+}}
+{{wide
+### Hammer 1490 DR
+| Date    | Session  | Event                      |
+|:--------|:---------|:---------------------------|
+| 15      | S44      | Party arrived at **Castle Naerytar** by boat with the lizardfolk escort. |
+| 15      | S44      | **Sinsong** was captured by a bullywug sage and taken into the castle. |
+| ...     | ...      | ... |
+}}
+
+::
+{{runeTable,wide,frame
+  {{note
+  ## The Greypeaks
+  **16 Hammer 1490 DR** (S54) → 
+  }}
+High in the mountains: a cult hunting lodge, a logging village under its heel, and a frozen fortress.
+}}
+{{wide
+### Hammer 1490 DR
+| Date    | Session  | Event                      |
+|:--------|:---------|:---------------------------|
+| 16      | S55      | Party infiltrated **Talis the White**'s hunting lodge disguised as cult reinforcements. |
+| 17      | S56      | Party exposed to **Talis** their plans and allegiances under a truth drug. |
+| 17      | S56      | **Talis** tasked the party to kill the **Nashkag** goblins and sabotage **Rezmir**'s cargo at the **Castle in the Clouds**. |
+| 17      | S56      | Party allied with the **Nashkag** goblins through **Sohey** and killed **Trepsin** instead of hunting them. |
+| 17      | S57      | Truce with **Sohey** and the **Nashkag**: tribe to lie low while party reports its extermination to **Talis**. |
+| 17      | S57      | **Talis** killed: wounded by **Nuberroca**, she summoned a wasp swarm and fled; **Nyx**'s arrow caught her mid-stride. |
+| 17      | S58      | **Talis**'s hunting lodge cleared; her dossier and three cellar captives recovered. |
+| 17      | S58      | Craggnor, **Varram the White**'s lieutenant, revealed Varram as a wyrmspeaker before dying in the cellar. |
+| 18      | S59      | **Sohey** trained the party through four combat lessons. |
+| 18      | S59      | Ariadne joined the party as their **Nashkag** guide for the march to **Parnast**. |
 }}
 
 {{pageNumber,auto}}

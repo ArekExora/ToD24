@@ -1,6 +1,6 @@
 # Session 57 timeline
 
-## Parnast
+## The Greypeaks
 
 ### Hammer 1490 DR
 | Date    | Session  | Event                                                                                                           |

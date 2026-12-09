@@ -385,6 +385,20 @@ def parse_session_timeline(path: Path, arc_titles: Set[str]) -> List[Event]:
 
 TABLE_HEADER = "| Date    | Session  | Event                      |"
 TABLE_ALIGN  = "|:--------|:---------|:---------------------------|"
+GAP_ROW      = f"| {'...':<7} | {'...':<8} | ... |"
+
+
+def _has_missing_session_between(
+    prev_sn: int,
+    next_sn: int,
+    sessions_with_timelines: Set[int],
+) -> bool:
+    """True iff any session number strictly between `prev_sn` and `next_sn`
+    lacks a per-session timeline file — i.e., its data is genuinely missing
+    rather than merely parked in a different arc."""
+    if next_sn <= prev_sn + 1:
+        return False
+    return any(sn not in sessions_with_timelines for sn in range(prev_sn + 1, next_sn))
 
 
 def group_events_by_arc_month(
@@ -553,8 +567,16 @@ def compose_arc_events_block(
     arc: Arc,
     arc_events_by_month: Dict[Tuple[int, str], List[Event]],
     footer: List[str],
+    sessions_with_timelines: Set[int],
+    next_arc_first_sn: Optional[int],
 ) -> List[str]:
-    """Emit one arc's full events section, including internal page breaks."""
+    """Emit one arc's full events section, including internal page breaks.
+
+    A gap row (`| ... | ... | ... |`) is appended to the current month table
+    whenever the jump from event `i` to event `i+1` (or, for the final event
+    in the arc, to the first event of the next arc) skips over at least one
+    session number that has no `timeline-<NN>.md` file.
+    """
     flat = flatten_arc_events(arc_events_by_month)
     breaks = compute_break_indices(arc, flat)
 
@@ -581,6 +603,15 @@ def compose_arc_events_block(
 
         out.append(format_row(e))
 
+        if i + 1 < len(flat):
+            next_sn: Optional[int] = flat[i + 1].session_num
+        else:
+            next_sn = next_arc_first_sn
+        if next_sn is not None and _has_missing_session_between(
+            e.session_num, next_sn, sessions_with_timelines
+        ):
+            out.append(GAP_ROW)
+
         if i in breaks:
             out.append("}}")
             out.append("")           # blank line before footer, for human readability
@@ -596,7 +627,12 @@ def compose_arc_events_block(
     return out
 
 
-def compose_timeline(arcs: Dict[str, Arc], events: List[Event], footer: List[str]) -> str:
+def compose_timeline(
+    arcs: Dict[str, Arc],
+    events: List[Event],
+    footer: List[str],
+    sessions_with_timelines: Set[int],
+) -> str:
     # Inline CSS pins the Date and Session column widths so every event table
     # across every page lines up visually, regardless of its own content width.
     # All tables in this brew are event tables with the same three columns.
@@ -611,8 +647,18 @@ def compose_timeline(arcs: Dict[str, Arc], events: List[Event], footer: List[str
     grouped = group_events_by_arc_month(events)
     arc_order = sorted(arcs.values(), key=lambda a: a.opened_sort)
 
-    arc_sections_emitted = 0
+    # First-event session_num per arc, used to detect cross-arc gaps.
+    arc_first_sn: Dict[str, int] = {}
     for arc in arc_order:
+        events_by_month = grouped.get(arc.title)
+        if not events_by_month:
+            continue
+        flat = flatten_arc_events(events_by_month)
+        if flat:
+            arc_first_sn[arc.title] = flat[0].session_num
+
+    arc_sections_emitted = 0
+    for idx, arc in enumerate(arc_order):
         if arc.title not in grouped:
             continue
         if arc_sections_emitted > 0:
@@ -623,7 +669,18 @@ def compose_timeline(arcs: Dict[str, Arc], events: List[Event], footer: List[str
             out.append("::")
         closed = derive_close(arc, arc_order, grouped)
         out.extend(format_arc_frame(arc, closed))
-        out.extend(compose_arc_events_block(arc, grouped[arc.title], footer))
+        next_arc_first_sn: Optional[int] = None
+        for next_arc in arc_order[idx + 1:]:
+            if next_arc.title in arc_first_sn:
+                next_arc_first_sn = arc_first_sn[next_arc.title]
+                break
+        out.extend(compose_arc_events_block(
+            arc,
+            grouped[arc.title],
+            footer,
+            sessions_with_timelines,
+            next_arc_first_sn,
+        ))
         arc_sections_emitted += 1
 
     # Always close the last page with a footer. If the final lines include a
@@ -652,11 +709,15 @@ def main() -> int:
     arc_titles = set(arcs.keys())
     events: List[Event] = []
     timeline_files = sorted(SESSIONS_DIR.glob("session-*/timeline-*.md"))
+    sessions_with_timelines: Set[int] = set()
     for timeline_file in timeline_files:
+        m = re.search(r"timeline-(\d+)\.md$", timeline_file.name)
+        if m:
+            sessions_with_timelines.add(int(m.group(1)))
         events.extend(parse_session_timeline(timeline_file, arc_titles))
     print(f"Parsed {len(events)} event(s) across {len(timeline_files)} per-session file(s)")
 
-    output = compose_timeline(arcs, events, footer)
+    output = compose_timeline(arcs, events, footer, sessions_with_timelines)
     OUT_PATH.write_text(output, encoding="utf-8")
     print(f"Wrote {OUT_PATH.relative_to(ROOT)} ({len(output.splitlines())} lines)")
     return 0
