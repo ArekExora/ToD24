@@ -5,4 +5,4 @@
 ### Uktar 1489 DR
 | Date    | Session  | Event                      |
 |:--------|:---------|:---------------------------|
-| 3       | S13      | Party departed **Elturel** downriver, bound for **Baldur's Gate**. |
+| 3       | S13      | Departed Elturel downriver, bound for Baldur's Gate. |

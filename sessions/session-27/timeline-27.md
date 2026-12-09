@@ -7,4 +7,4 @@
 |:-----|:--------|:------------------------------------------------------------|
 | 25   | S27     | **Nyx** rescued, the doppelganger impersonating her killed. |
 | 26   | S27     | **Carlon Amoffel** the Harper killed overnight.             |
-| 29   | S27     | **Anton** fled with a wagon of the cult treasure.           |
+| 29   | S27     | **Anton** fled with one of the two cult treasure wagons.    |

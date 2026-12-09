@@ -6,4 +6,4 @@
 | Date    | Session  | Event                      |
 |:--------|:---------|:---------------------------|
 | 26      | S10      | Third dragon egg in the hatchery destroyed by **Nuberroca**. |
-| 26      | S10      | **Eguzkilore** resurrected at the **Chauntea** temple in **Greenest**. |
+| 26      | S10      | **Eguzkilore** resurrected at the Chauntea temple in Greenest. |

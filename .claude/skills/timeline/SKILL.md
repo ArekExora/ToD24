@@ -140,7 +140,7 @@ The per-session file carries the **data layer only** — arc title(s), month sub
 ### <Month> <YYYY> DR
 | Date    | Session  | Event                      |
 |:--------|:---------|:---------------------------|
-| <DD>    | S<NN>    | <Event text. Bold main actor / central noun only.> |
+| <DD>    | S<NN>    | <Event text. Bold main actor(s) only; see the Bold rule below.> |
 | <DD - DD> | S<NN>  | <Event that spans several in-fiction days.> |
 
 ### <Next Month> <YYYY> DR    <!-- only when the session crosses a month boundary -->
@@ -166,7 +166,7 @@ The per-session file carries the **data layer only** — arc title(s), month sub
   ```
   | Date    | Session  | Event                      |
   |:--------|:---------|:---------------------------|
-  | 22      | S01      | Party arrives at **Greenest** during a raid. |
+  | 22      | S01      | Party formed at **Greenest** during a raid. |
   ```
 
   Column widths in the source may be padded for readability; they don't affect rendering. The three column headers are literally *Date*, *Session*, *Event*.
@@ -179,7 +179,17 @@ The per-session file carries the **data layer only** — arc title(s), month sub
 - **Session cell.** `S<NN>` only — no parentheses, no prefix. Zero-padded to two digits (`S01`, `S07`, `S12`). The explicit session cell lets a row be copy-pasted or merged into `campaign/timeline.md` without losing its session anchor.
 - **Event cell.** The event text. One short clause, not a sentence with multiple clauses. Prefer merging a death and its same-session resurrection into a single clause over splitting. If the event text runs to more than ~20 words, re-grain it: either it bundles distinct events (split and reconsider which qualify), or it carries tactical colour that belongs in the minutes (trim).
 - **No em dashes (`—`) in event text.** Em dashes take visible space in the rendered table cell and read as stilted prose. Use **colon** when the second clause names or elaborates (*"Cult leadership named: **Rezmir** …"*), **semicolon** when two clauses are related but independent (*"attacks the keep and withdraws wounded; parting line reveals it was hired"*), **period + new sentence** when the second clause stands on its own (*"Cult camp located in the hills south of **Greenest**. Strength roughly 200–300."*), or restructure to avoid the dash entirely. Hyphens (`-`) for compounds (*"black half-dragon"*) are fine.
-- **Bold proper nouns, plain descriptors.** PCs, sheet NPCs, factions, deities, and named locations (cities, rivers, taverns, roadhouses, specific landmarks — anything with a proper-noun name) get `**bold**` wherever they appear in the event, even when the location is just the venue rather than the central noun (`met **Ontharr Frume** at the **A Pair of Black Antlers** tavern`). Generic descriptors stay plain (*"the tavern"*, *"the keep"*, *"a cleric"*, *"the cult camp"*, *"the hatchery cave"*) — bolding a bare common noun adds visual noise without picking out a referent. **Carve-out: passive-role personal names stay plain.** A person named only as sponsor, instrument, or facilitator in a *"by X"* / *"at X's direction"* construction (`sworn into the **Order of the Gauntlet** by Ontharr`, `at Tarbaw's direction`) stays plain — the faction, action, or main actor is the point; adding the facilitator to the bold set inflates the apparent actor-count. Rule of thumb: the event should still read as a coherent summary if someone scans only the bolded tokens. No other emphasis. No `[EPIC]` markers.
+- **Bold the main actor(s), or — when no actor is bolded — the main proper-noun target of the action.** The main actor is the subject or agent whose action the event records: the one doing, being done to, or being named. When the actor is the party (plain / implicit) or any other common-noun collective, bold the **direct object or destination** of the central verb if it is a proper noun, so every event carries at least one bolded token. Everything else stays plain: incidental venues when another proper-noun is already bolded, deity-named temples (*"the Chauntea temple"*, *"the Tiamat chamber"* — bold `**Chauntea**` / `**Tiamat**` only when the chamber or temple *is* the target of the central verb), named items granted or seized (*"the Forest Longbow"*), factions mentioned contextually (*"via the Tiamat insignia"*), facilitators (`by X`, `at X's direction`), hirers who tasked someone, non-sheet companions. **Rule of thumb:** a bold-only scan of the row should tell you who or what the event is about. If nothing bolds under this rule, no bold — not every event has a proper-noun protagonist. No other emphasis. No `[EPIC]` markers.
+
+  Examples:
+  - Subject agent: `**Tarbaw Nighthill** tasked the party with clearing the keep's old tunnel.`
+  - Subject patient (passive): `**Sinsong** killed by a spider swarm, resurrected at the keep by a cleric.`
+  - Agent in a `by X` phrase where X is the real doer, not a facilitator: `Third dragon egg destroyed by **Nuberroca**.`
+  - Two main actors: `**Nuberroca** duelled **Langdedrosa Cyanwrath** at the keep gate; fell but lived.`
+  - No actor bolded → bold proper-noun target: `Met the **Company of the Boar** at The Wayside Rest.`
+  - No actor bolded → bold destination: `Arrived at **Elturel**; met **Ontharr Frume** at the A Pair of Black Antlers tavern.`
+  - No proper-noun target: `Defeated the cultists at the Delimbiyr pass; seized their loot.` (all common nouns → no bold)
+- **Party as implicit subject.** The timeline is about the party. When the party is the actor, prefer verb-leading implicit-subject phrasing (*"Departed Elturel downriver, bound for Baldur's Gate."*) over `Party …` openers, to keep the row's visual weight on the action and target. `Party …` openers are still fine where the party's formation, dissolution, or state-change *is* the beat (*"Party formed at Greenest during a raid."*).
 - **Neutral past tense.** No editorial spin, no in-fiction flourish, no invention beyond what the minutes support.
 - **Travel: departure, not journey.** When the party travels between locations, tag the **departure date** and phrase the event as the departure (`Party departed **X**, bound for **Y**`). The arrival belongs to its own date and is often best merged into whatever first happens on arrival (`Party arrived at **Y**, where **Z** joined them`). Prefer a single departure date over a range spanning the journey — the journey's midpoints usually carry no event and clutter the timeline.
 - **No citations.** The file is downstream of accepted canon; no `[T:…]`, `[GM]`, or `[derived:…]` tags.

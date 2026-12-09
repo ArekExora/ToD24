@@ -6,5 +6,5 @@
 | Date    | Session  | Event                      |
 |:--------|:---------|:---------------------------|
 | 23      | S04      | **Tarbaw** tasked the party with scouting the cult camp for motivations, leaders, numbers, and plans. |
-| 23      | S04      | Party tasked with finding the monk **Leosin Erlanthar**, captured while tracking the cult. |
-| 23      | S04      | Party recruited the wounded keep guard **Miguel** as guide. |
+| 23      | S04      | Tasked with finding the monk **Leosin Erlanthar**, captured while tracking the cult. |
+| 23      | S04      | Recruited the wounded keep guard **Miguel** as guide. |

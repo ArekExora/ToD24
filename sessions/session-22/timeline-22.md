@@ -6,7 +6,7 @@
 | Date    | Session  | Event                      |
 |:--------|:---------|:---------------------------|
 | 27      | S22      | **Carlon Amoffel**, a Harper buried alive in the road, was rescued and joined the party. |
-| 30      | S22      | A golden stag avatar of Silvanus granted **Nyx** the **Forest Longbow** and a prophecy. |
+| 30      | S22      | A golden stag avatar of Silvanus granted **Nyx** the *Forest Longbow* and a prophecy. |
 
 ### Nightal 1489 DR
 | Date    | Session  | Event                      |
